@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sift FAQ</title>
+  <meta name="description" content="Answers about Sift, the free Android app for decluttering photos and videos with swipes: permissions, removing and restoring, sessions, privacy and troubleshooting.">
+  <style>
+    :root {
+      --bg: #F8F8F5; --surface: #FFFFFF; --text: #171717; --muted: #6B6B6B;
+      --border: #E7E7E2; --accent: #202020;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101010; --surface: #1C1C1C; --text: #F5F5F5; --muted: #A3A3A3;
+        --border: #303030; --accent: #F5F5F5;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 20px; text-decoration: none; color: var(--text); }
+    h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 16px 0 8px; }
+    h2 { font-size: 20px; line-height: 1.3; margin: 40px 0 12px; letter-spacing: -0.01em; scroll-margin-top: 16px; }
+    .muted { color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
+    nav a { font-size: 14px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px;
+      background: var(--surface); text-decoration: none; color: var(--text); }
+    details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; margin: 8px 0; }
+    summary { cursor: pointer; padding: 14px 16px; font-weight: 600; list-style: none;
+      display: flex; justify-content: space-between; gap: 12px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 20px; line-height: 1.3; }
+    details[open] summary::after { content: "\2212"; }
+    summary:focus-visible, nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
+    details p { margin: 0; padding: 0 16px 16px; color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+    @media (max-width: 480px) { h1 { font-size: 26px; } }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Sift?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift is a free Android app that helps you declutter your photos and videos with simple swipes. You choose what to review, swipe left to remove or right to keep, check your choices, and confirm. Removed items go to your device's trash, where you can restore them."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Sift really free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. There are no subscriptions, ads, paywalls or premium features, and there never will be."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which Android versions does Sift support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Android 11 and newer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does Sift ask for access to my photos and videos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift has to read your gallery to show you your photos and videos. It only reads them: it never edits your media. Sift asks for access only after you tap Get started."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I only want to share some photos with Sift?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On Android 14 and newer you can choose to share selected photos and videos only. Sift works with whatever you share and shows a \"Limited media access\" notice with a Manage button, so you can share more at any time. On earlier Android versions you either allow access or you don't."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I denied permission. How do I fix it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open Sift and tap Allow media access. If Android no longer shows the permission window, tap Open settings, go to Permissions, and allow Photos and videos. Return to Sift and it will pick up the change."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I decide what to keep?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Swipe a photo or video left to mark it for removal, or right to keep it. You can also tap the Remove and Keep buttons if you prefer, or if swiping is hard for you."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does swiping left delete my photo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Swiping left only marks the item. Nothing leaves your gallery until you review the marked items and confirm in Android's own dialog."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I undo a decision?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Tap Undo to go back one card at a time and reverse your last decisions. Undo works until an item has been moved to the trash. After that, restore it from your device's trash (see below)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I see a photo or video bigger?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap a photo to open it full screen, where you can pinch to zoom. For videos, tap play, or open the menu (the three dots) and choose Preview full screen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do videos work in Sift?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Videos never start on their own. Tap play, and they play muted by default. Tap the speaker icon for sound, and drag the bar at the bottom of the video to skip around. Dragging that bar never swipes the card."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do I see what I've marked?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At the bottom of the swipe screen it says how many items are marked and how much space they take. Tap it, or choose Review marked items from the menu, to open the review screen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What can I do on the review screen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap an item to deselect or reselect it, and press and hold to see it larger. Deselected items stay in your gallery. When you're happy, tap Remove and confirm in Android's dialog. You can also go back and keep swiping, or finish without removing anything."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I clean specific folders?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Choose By Folder, tick one or more folders (nothing is selected for you), and tap Start swiping. Only items from those folders are included."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I clean by month?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Choose By Month to go through your gallery month by month across all your folders. Tick the months you want, and Start swiping includes only photos and videos from those months."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does Sift decide which month a photo belongs to?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It uses the date the photo or video was taken, or the date it was added to your device if no taken date is stored. Items with no date at all appear under Unknown date at the end of the list."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I have years of photos. How do I get around quickly?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In By Month, each year is a section you can fold and unfold by tapping its header. Folded years still show how many months you've selected inside them. Tap Jump to year to go straight to any year."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I clean only photos, or only videos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Use the All, Photos and Videos filters before you start. The totals at the bottom update to match."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does searching clear my selection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Your selections stay even when search hides them. The totals at the bottom always count everything you've selected."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do removed photos and videos go?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "To your device's trash. Sift never permanently deletes anything. Android asks you to confirm every removal, and the items can be restored from the trash."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I restore something I removed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open your gallery app (for example Google Photos, Samsung Gallery or Files) and look for Trash or Recycle bin, then restore the item. The exact name and place depend on your phone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long do items stay in the trash?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Until your phone empties the trash, which is typically after about 30 days, though this depends on your device. You can also empty it yourself."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I removed photos but my storage didn't go down. Why?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Items in the trash still use space. Storage is freed only when the trash is emptied. That's why Sift says \"potential storage recovery\" rather than \"space freed\"."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does Android ask me to confirm?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Android requires your approval before one app moves another app's photos to the trash. This protects you, and it means Sift can't remove anything without you saying yes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does \"Removal paused\" mean?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The removal didn't finish, for example because you cancelled Android's confirmation. Nothing was lost: your queued items are still saved. Choose Try again, or Save for later."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I removed a photo that was backed up to the cloud?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift doesn't connect to any cloud service. What happens to a backed-up copy depends on your backup app, such as Google Photos, so check that app's settings. When in doubt, restore the item from the trash first."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I stop and continue later?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Tap the X and choose Save and exit. Next time, tap Continue session on the home screen. Your progress also survives if you close the app or restart your phone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does Discard session do?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It forgets your keep and remove decisions for that session. It never changes your photos or videos."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens if I start a new session while one is unfinished?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift asks whether to resume the old session or discard it. It never overwrites your progress silently."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do some items say \"Media unavailable\"?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The file was moved or deleted outside Sift, or it isn't covered by your current access. Tap Skip item and carry on."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Sift upload my photos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Everything happens on your phone. Sift has no internet permission, no accounts, no ads and no analytics."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does Sift store?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only your settings, simple statistics (sessions, items moved to trash, size), and the progress of an unfinished session. It doesn't copy your photos. Read the full policy at https://fawadtariq.github.io/sift-app/privacy.html"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I erase Sift's data?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Go to Settings, then Clear local session history. This removes saved progress and statistics, and does not touch your photos. Uninstalling Sift removes everything it stored."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use Sift offline?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Sift works fully offline."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Some of my photos don't show up in Sift. Why?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Common reasons: you gave Sift access to selected photos only (Android 14+), the photos are only in the cloud and not on your device, or they're in a folder Android doesn't make available to apps. Check Manage media access in Settings."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "The counts don't match my gallery app. Why?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift counts photos and videos on your device that it has access to, and gallery apps may group or count items differently, for example by including cloud-only photos."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A video won't play.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap Try again. Some unusual video formats aren't supported by your phone. You can still keep or remove the video."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "The app is slow with a very large gallery.",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sift loads thumbnails as you scroll, so the first scan of a very large gallery can take a few seconds. Fold years you aren't using in By Month, and pick specific folders or months to start faster."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Sift find duplicates or clean junk files?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Sift is for reviewing your own photos and videos by hand. It doesn't detect duplicates, delete caches or optimize your phone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What can I change in Settings?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Appearance (system, light or dark), default sorting (newest, oldest or largest first), haptic feedback, media access, privacy information, clearing local history, and open-source licenses."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I get help or report a problem?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Email connect@fawadtariq.dev. Tell us your phone model and Android version, and what you were doing when it happened. Please don't send photos."
+   }
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./">sift</a>
+    <h1>Frequently asked questions</h1>
+    <p class="muted">Quick answers about using Sift. Can&rsquo;t find yours? <a href="#contact">Get in touch</a>.</p>
+    <nav aria-label="FAQ sections"><a href="#getting-started">Getting started</a> <a href="#swiping">Swiping and reviewing</a> <a href="#choosing">Choosing what to clean</a> <a href="#removing">Removing and storage</a> <a href="#sessions">Sessions and progress</a> <a href="#privacy">Privacy and data</a> <a href="#troubleshooting">Troubleshooting</a> <a href="#settings">Settings</a> <a href="#contact">Contact</a></nav>
+  </header>
+
+  <section id="getting-started">
+    <h2>Getting started</h2>
+    <details><summary>What is Sift?</summary><p>Sift is a free Android app that helps you declutter your photos and videos with simple swipes. You choose what to review, swipe left to remove or right to keep, check your choices, and confirm. Removed items go to your device's trash, where you can restore them.</p></details>
+    <details><summary>Is Sift really free?</summary><p>Yes. There are no subscriptions, ads, paywalls or premium features, and there never will be.</p></details>
+    <details><summary>Which Android versions does Sift support?</summary><p>Android 11 and newer.</p></details>
+    <details><summary>Why does Sift ask for access to my photos and videos?</summary><p>Sift has to read your gallery to show you your photos and videos. It only reads them: it never edits your media. Sift asks for access only after you tap Get started.</p></details>
+    <details><summary>What if I only want to share some photos with Sift?</summary><p>On Android 14 and newer you can choose to share selected photos and videos only. Sift works with whatever you share and shows a "Limited media access" notice with a Manage button, so you can share more at any time. On earlier Android versions you either allow access or you don't.</p></details>
+    <details><summary>I denied permission. How do I fix it?</summary><p>Open Sift and tap Allow media access. If Android no longer shows the permission window, tap Open settings, go to Permissions, and allow Photos and videos. Return to Sift and it will pick up the change.</p></details>
+  </section>
+  <section id="swiping">
+    <h2>Swiping and reviewing</h2>
+    <details><summary>How do I decide what to keep?</summary><p>Swipe a photo or video left to mark it for removal, or right to keep it. You can also tap the Remove and Keep buttons if you prefer, or if swiping is hard for you.</p></details>
+    <details><summary>Does swiping left delete my photo?</summary><p>No. Swiping left only marks the item. Nothing leaves your gallery until you review the marked items and confirm in Android's own dialog.</p></details>
+    <details><summary>Can I undo a decision?</summary><p>Yes. Tap Undo to go back one card at a time and reverse your last decisions. Undo works until an item has been moved to the trash. After that, restore it from your device's trash (see below).</p></details>
+    <details><summary>How do I see a photo or video bigger?</summary><p>Tap a photo to open it full screen, where you can pinch to zoom. For videos, tap play, or open the menu (the three dots) and choose Preview full screen.</p></details>
+    <details><summary>How do videos work in Sift?</summary><p>Videos never start on their own. Tap play, and they play muted by default. Tap the speaker icon for sound, and drag the bar at the bottom of the video to skip around. Dragging that bar never swipes the card.</p></details>
+    <details><summary>Where do I see what I've marked?</summary><p>At the bottom of the swipe screen it says how many items are marked and how much space they take. Tap it, or choose Review marked items from the menu, to open the review screen.</p></details>
+    <details><summary>What can I do on the review screen?</summary><p>Tap an item to deselect or reselect it, and press and hold to see it larger. Deselected items stay in your gallery. When you're happy, tap Remove and confirm in Android's dialog. You can also go back and keep swiping, or finish without removing anything.</p></details>
+  </section>
+  <section id="choosing">
+    <h2>Choosing what to clean</h2>
+    <details><summary>Can I clean specific folders?</summary><p>Yes. Choose By Folder, tick one or more folders (nothing is selected for you), and tap Start swiping. Only items from those folders are included.</p></details>
+    <details><summary>Can I clean by month?</summary><p>Yes. Choose By Month to go through your gallery month by month across all your folders. Tick the months you want, and Start swiping includes only photos and videos from those months.</p></details>
+    <details><summary>How does Sift decide which month a photo belongs to?</summary><p>It uses the date the photo or video was taken, or the date it was added to your device if no taken date is stored. Items with no date at all appear under Unknown date at the end of the list.</p></details>
+    <details><summary>I have years of photos. How do I get around quickly?</summary><p>In By Month, each year is a section you can fold and unfold by tapping its header. Folded years still show how many months you've selected inside them. Tap Jump to year to go straight to any year.</p></details>
+    <details><summary>Can I clean only photos, or only videos?</summary><p>Yes. Use the All, Photos and Videos filters before you start. The totals at the bottom update to match.</p></details>
+    <details><summary>Does searching clear my selection?</summary><p>No. Your selections stay even when search hides them. The totals at the bottom always count everything you've selected.</p></details>
+  </section>
+  <section id="removing">
+    <h2>Removing and storage</h2>
+    <details><summary>Where do removed photos and videos go?</summary><p>To your device's trash. Sift never permanently deletes anything. Android asks you to confirm every removal, and the items can be restored from the trash.</p></details>
+    <details><summary>How do I restore something I removed?</summary><p>Open your gallery app (for example Google Photos, Samsung Gallery or Files) and look for Trash or Recycle bin, then restore the item. The exact name and place depend on your phone.</p></details>
+    <details><summary>How long do items stay in the trash?</summary><p>Until your phone empties the trash, which is typically after about 30 days, though this depends on your device. You can also empty it yourself.</p></details>
+    <details><summary>I removed photos but my storage didn't go down. Why?</summary><p>Items in the trash still use space. Storage is freed only when the trash is emptied. That's why Sift says "potential storage recovery" rather than "space freed".</p></details>
+    <details><summary>Why does Android ask me to confirm?</summary><p>Android requires your approval before one app moves another app's photos to the trash. This protects you, and it means Sift can't remove anything without you saying yes.</p></details>
+    <details><summary>What does "Removal paused" mean?</summary><p>The removal didn't finish, for example because you cancelled Android's confirmation. Nothing was lost: your queued items are still saved. Choose Try again, or Save for later.</p></details>
+    <details><summary>What if I removed a photo that was backed up to the cloud?</summary><p>Sift doesn't connect to any cloud service. What happens to a backed-up copy depends on your backup app, such as Google Photos, so check that app's settings. When in doubt, restore the item from the trash first.</p></details>
+  </section>
+  <section id="sessions">
+    <h2>Sessions and progress</h2>
+    <details><summary>Can I stop and continue later?</summary><p>Yes. Tap the X and choose Save and exit. Next time, tap Continue session on the home screen. Your progress also survives if you close the app or restart your phone.</p></details>
+    <details><summary>What does Discard session do?</summary><p>It forgets your keep and remove decisions for that session. It never changes your photos or videos.</p></details>
+    <details><summary>What happens if I start a new session while one is unfinished?</summary><p>Sift asks whether to resume the old session or discard it. It never overwrites your progress silently.</p></details>
+    <details><summary>Why do some items say "Media unavailable"?</summary><p>The file was moved or deleted outside Sift, or it isn't covered by your current access. Tap Skip item and carry on.</p></details>
+  </section>
+  <section id="privacy">
+    <h2>Privacy and data</h2>
+    <details><summary>Does Sift upload my photos?</summary><p>No. Everything happens on your phone. Sift has no internet permission, no accounts, no ads and no analytics.</p></details>
+    <details><summary>What does Sift store?</summary><p>Only your settings, simple statistics (sessions, items moved to trash, size), and the progress of an unfinished session. It doesn't copy your photos. Read the full policy at <a href="privacy.html">https://fawadtariq.github.io/sift-app/privacy.html</a></p></details>
+    <details><summary>How do I erase Sift's data?</summary><p>Go to Settings, then Clear local session history. This removes saved progress and statistics, and does not touch your photos. Uninstalling Sift removes everything it stored.</p></details>
+    <details><summary>Can I use Sift offline?</summary><p>Yes. Sift works fully offline.</p></details>
+  </section>
+  <section id="troubleshooting">
+    <h2>Troubleshooting</h2>
+    <details><summary>Some of my photos don't show up in Sift. Why?</summary><p>Common reasons: you gave Sift access to selected photos only (Android 14+), the photos are only in the cloud and not on your device, or they're in a folder Android doesn't make available to apps. Check Manage media access in Settings.</p></details>
+    <details><summary>The counts don't match my gallery app. Why?</summary><p>Sift counts photos and videos on your device that it has access to, and gallery apps may group or count items differently, for example by including cloud-only photos.</p></details>
+    <details><summary>A video won't play.</summary><p>Tap Try again. Some unusual video formats aren't supported by your phone. You can still keep or remove the video.</p></details>
+    <details><summary>The app is slow with a very large gallery.</summary><p>Sift loads thumbnails as you scroll, so the first scan of a very large gallery can take a few seconds. Fold years you aren't using in By Month, and pick specific folders or months to start faster.</p></details>
+    <details><summary>Does Sift find duplicates or clean junk files?</summary><p>No. Sift is for reviewing your own photos and videos by hand. It doesn't detect duplicates, delete caches or optimize your phone.</p></details>
+  </section>
+  <section id="settings">
+    <h2>Settings</h2>
+    <details><summary>What can I change in Settings?</summary><p>Appearance (system, light or dark), default sorting (newest, oldest or largest first), haptic feedback, media access, privacy information, clearing local history, and open-source licenses.</p></details>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <details><summary>How do I get help or report a problem?</summary><p>Email <a href="mailto:connect@fawadtariq.dev">connect@fawadtariq.dev</a>. Tell us your phone model and Android version, and what you were doing when it happened. Please don't send photos.</p></details>
+  </section>
+
+  <footer>
+    <a href="./">Home</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:connect@fawadtariq.dev">connect@fawadtariq.dev</a>
+  </footer>
+</main>
+</body>
+</html>
